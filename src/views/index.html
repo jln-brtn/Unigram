@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connexion Wi-Fi</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🌐</div>
+    <h1>Connexion Wi-Fi</h1>
+    <p class="subtitle">Veuillez vous identifier pour accéder à Internet</p>
+    
+    <form id="loginForm">
+      <div class="form-group">
+        <label for="username">Nom d'utilisateur</label>
+        <input 
+          type="text" 
+          id="username" 
+          name="username" 
+          placeholder="Saisissez votre nom"
+          required
+          autocomplete="off"
+        >
+      </div>
+      
+      <button type="submit" class="submit-btn" id="submitBtn">
+        <span class="spinner" id="spinner"></span>
+        <span id="btnText">Demander l'accès</span>
+      </button>
+    </form>
+    
+    <div class="waiting-message" id="waitingMessage">
+      <strong>⏳ Demande en cours de validation</strong><br>
+      Votre demande d'accès a été transmise à l'administrateur. Veuillez patienter pendant la validation.
+    </div>
+  </div>
+
+  <script src="/assets/script.js"></script>
+</body>
+</html>
